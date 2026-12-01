@@ -119,6 +119,8 @@ a {
 .link span {
   transition: color 0.2s;
   text-underline-offset: 0.15em;
+  text-decoration: underline;
+  text-decoration-thickness: 0.5px;
 }
 
 .link:hover span {
